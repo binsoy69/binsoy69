@@ -1,10 +1,12 @@
-![From interface to device](https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0B1220,100:0F766E&section=header&text=From%20interface%20to%20device&fontSize=34&fontColor=ffffff&fontAlignY=36)
+![Vince Maravillas - from interface to device](https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1220,55:0F766E,100:06B6D4&section=header&text=INTERFACE%20TO%20DEVICE&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=VINCE%20MARAVILLAS%20%2F%20SOFTWARE%20%2B%20EMBEDDED&descSize=20&descAlignY=60)
 
 # Hi, I'm Vince Maravillas
 
 **Software & embedded systems developer**
 
-`Desktop apps` · `Firmware` · `Workflow automation`
+| **01 / INTERFACE** | **02 / WORKFLOWS** | **03 / DEVICE** |
+| :--- | :--- | :--- |
+| Desktop apps | Automation | Firmware |
 
 I build desktop apps, write firmware, and automate workflows that take too many manual steps. I like work that lets me follow a problem all the way from the interface to the device.
 
@@ -16,7 +18,7 @@ I build desktop apps, write firmware, and automate workflows that take too many 
 
 ## Featured work
 
-### [Monolith](https://github.com/binsoy69/monolith)
+### 01 / [Monolith](https://github.com/binsoy69/monolith)
 
 ![Desktop app](https://img.shields.io/badge/Desktop%20app-0F766E?style=flat-square)
 ![Electron](https://img.shields.io/badge/Electron-243447?style=flat-square&logo=electron&logoColor=white)
@@ -25,11 +27,11 @@ I build desktop apps, write firmware, and automate workflows that take too many 
 
 A local-first desktop workspace for planning, tracking habits, taking notes, and managing expenses.
 
-**My work:** I built the food journal feature, from the SQLite data layer and Electron bridge to quick entry and dashboard integration.
+> **My work:** I built the food journal feature, from the SQLite data layer and Electron bridge to quick entry and dashboard integration.
 
 [Explore the source and setup instructions →](https://github.com/binsoy69/monolith#readme)
 
-### [Plastic Bottle Exchange System](https://github.com/binsoy69/Plastic-Bottle-Exchange-System)
+### 02 / [Plastic Bottle Exchange System](https://github.com/binsoy69/Plastic-Bottle-Exchange-System)
 
 ![Embedded prototype](https://img.shields.io/badge/Embedded%20prototype-0F766E?style=flat-square)
 ![Arduino Uno](https://img.shields.io/badge/Arduino%20Uno-007F83?style=flat-square&logo=arduino&logoColor=white)
@@ -37,7 +39,7 @@ A local-first desktop workspace for planning, tracking habits, taking notes, and
 
 Firmware for an Arduino Uno prototype that weighs and sorts bottles and dispenses a measured water reward.
 
-**My work:** I wrote calibration tools for the load cell, servos, and pump. I also added a firmware check that keeps the mechanism from moving when a bottle exceeds the calibrated weight limit.
+> **My work:** I wrote calibration tools for the load cell, servos, and pump. I also added a firmware check that keeps the mechanism from moving when a bottle exceeds the calibrated weight limit.
 
 [Explore the firmware and hardware notes →](https://github.com/binsoy69/Plastic-Bottle-Exchange-System#readme)
 
