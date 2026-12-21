@@ -1,14 +1,18 @@
-![Navy and teal header](https://capsule-render.vercel.app/api?type=waving&height=125&color=0:0B1220,100:0F766E&section=header)
+![From interface to device](https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0B1220,100:0F766E&section=header&text=From%20interface%20to%20device&fontSize=34&fontColor=ffffff&fontAlignY=36)
 
-# Hi, I’m Vince Maravillas
+# Hi, I'm Vince Maravillas
 
 **Software & embedded systems developer**
+
+`Desktop apps` · `Firmware` · `Workflow automation`
 
 I build desktop apps, write firmware, and automate workflows that take too many manual steps. I like work that lets me follow a problem all the way from the interface to the device.
 
 **Open to remote roles and freelance projects.**
 
 [![Email Vince](https://img.shields.io/badge/Email%20me-0F766E?style=for-the-badge)](mailto:binslegendary@gmail.com)
+
+[Featured work](#featured-work) · [Tools](#what-i-work-with) · [Activity](#js-contribution-activity)
 
 ## Featured work
 
